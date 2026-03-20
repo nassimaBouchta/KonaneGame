@@ -1,0 +1,65 @@
+# depslib dependency file v1.0
+1771545849 source:c:\users\hp\onedrive\desktop\final\board.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"headers.h"
+
+1771545849 c:\users\hp\onedrive\desktop\final\headers.h
+
+1771730234 source:c:\users\hp\onedrive\desktop\final\helpers.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"headers.h"
+
+1771545849 source:c:\users\hp\onedrive\desktop\final\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"headers.h"
+
+1769827653 source:c:\users\hp\onedrive\desktop\final\moves.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"headers.h"
+
+1771545849 source:c:\users\hp\onedrive\desktop\final\menus.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"headers.h"
+
+1771545849 source:c:\users\hp\onedrive\desktop\final\winnerdeclaration.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"headers.h"
+
+1771766212 source:c:\users\hp\onedrive\desktop\final\playingphase.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<string.h>
+	"headers.h"
+
+1771545849 source:c:\users\hp\onedrive\desktop\final\hintsystem.c
+	<stdio.h>
+	"headers.h"
+
+1771545849 source:c:\users\hp\onedrive\desktop\final\playingphaseai.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<string.h>
+	"headers.h"
+
+1771547676 source:c:\users\hp\onedrive\desktop\final\playingphaseadvancedai.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<string.h>
+	<math.h>
+	"headers.h"
+
